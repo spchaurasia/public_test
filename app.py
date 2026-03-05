@@ -21,7 +21,7 @@ def login():
     result = cursor.fetchone()
 
     if result:
-        return "Login successful"
+        return "Login successful added"
     else:
         return "Invalid credentials"
 
