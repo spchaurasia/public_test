@@ -32,7 +32,7 @@ def run_command():
 
     # Command Injection vulnerability
     output = os.popen(cmd).read()
-
+print(output)
     return output
 
 
